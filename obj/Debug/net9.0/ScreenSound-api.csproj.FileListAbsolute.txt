@@ -1,0 +1,14 @@
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\bin\Debug\net9.0\ScreenSound-api.exe
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\bin\Debug\net9.0\ScreenSound-api.deps.json
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\bin\Debug\net9.0\ScreenSound-api.runtimeconfig.json
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\bin\Debug\net9.0\ScreenSound-api.dll
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\bin\Debug\net9.0\ScreenSound-api.pdb
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\obj\Debug\net9.0\ScreenSound-api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\obj\Debug\net9.0\ScreenSound-api.AssemblyInfoInputs.cache
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\obj\Debug\net9.0\ScreenSound-api.AssemblyInfo.cs
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\obj\Debug\net9.0\ScreenSound-api.csproj.CoreCompileInputs.cache
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\obj\Debug\net9.0\ScreenSound-api.dll
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\obj\Debug\net9.0\refint\ScreenSound-api.dll
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\obj\Debug\net9.0\ScreenSound-api.pdb
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\obj\Debug\net9.0\ScreenSound-api.genruntimeconfig.cache
+C:\Users\PedroHenriqueRogelSa\estudo\alura\ScreenSound-api\obj\Debug\net9.0\ref\ScreenSound-api.dll

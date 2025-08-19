@@ -1,0 +1,8 @@
+{
+  "nome": "Pedro",
+  "dados": [
+    { "Nome": "Pedro", "Idade": 19, "Email": "pedrorogel3@gmail.com" },
+    { "Nome": "Vinicius", "Idade": 19, "Email": "viniciuscruz@gmailcom" },
+    { "Nome": "Lucas", "Idade": 20, "Email": "lucas@gmail.com" }
+  ]
+}
